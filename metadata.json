@@ -1,0 +1,7 @@
+{
+  "name": "MedMinder",
+  "description": "A senior-friendly medication tracker with AI-powered label scanning and refill reminders.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
